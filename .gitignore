@@ -2,7 +2,17 @@
 .env
 .env.*
 !.env.example
-credentials.json
+credentials*.json
+client_secret*.json
+service-account*.json
+application_default_credentials.json
+token.pickle
+token.json
+*.pem
+*.key
+*.p12
+*.pfx
+.streamlit/secrets.toml
 
 # Python
 __pycache__/
